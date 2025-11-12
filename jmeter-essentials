@@ -1,0 +1,25 @@
+1. Why JMeter? / Advantages of JMeter
+  - Open source and free
+  - Versatile (support many protocol:HTTP,FTP,JDBC.etc) & extensible (support many plugins)
+  - User-Friendly GUI
+  - Strong community support
+  - Integration with CI/CD pipelines
+  - Cross platform support (Windows, mac, linux because JMeter build on Java)
+
+2. Install Java and JMeter on Mac
+  - Required install Java LTS latest version
+  - set java env variable JAVA_HOME
+  - Download & install JMeter form official website
+
+3. Install Java and JMeter on Windows
+  - Required install Java LTS latest version
+  - set java env variable JAVA_HOME
+  - Download & install JMeter form official website, extract and open file .jar in /bin
+
+4. Create first JMeter test (How to create test plan in JMeter)
+  - Open JMeter.jar in /bin
+  - Create New Test Plan, add Name testplan and save to .jmx in spesific folder
+  - Right click in testplan, add -> Threads (Users) -> Thread Group
+  - Can settings Thread Group with spesific configuration
+  - Next add sampler -> request to settings request config
+  - Add Listener -> view results tree & view results in table to show view result
